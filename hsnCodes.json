@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18",
+  "codes": [
+    {
+      "key": "laptop_display",
+      "label": "Laptop Screen / LED LCD Panel",
+      "hsn": "85285200",
+      "gst": 18,
+      "keywords": ["laptop display", "laptop screen", "laptop lcd", "laptop led", "edp panel"]
+    },
+    {
+      "key": "laptop_battery",
+      "label": "Laptop Battery",
+      "hsn": "85076000",
+      "gst": 18,
+      "keywords": ["laptop battery", "notebook battery"]
+    },
+    {
+      "key": "laptop_charger",
+      "label": "Laptop Charger / Power Adapter",
+      "hsn": "85044090",
+      "gst": 18,
+      "keywords": ["laptop charger", "laptop adapter", "laptop adaptor"]
+    },
+    {
+      "key": "pc_motherboard",
+      "label": "PC / Laptop Motherboard",
+      "hsn": "84733020",
+      "gst": 18,
+      "keywords": ["pc motherboard", "desktop motherboard", "laptop motherboard", "h61", "h81", "h110", "h310", "h410", "h510", "h610", "b450", "b550"]
+    },
+    {
+      "key": "pc_processor",
+      "label": "Computer Processor (Intel / AMD CPU)",
+      "hsn": "84733010",
+      "gst": 18,
+      "keywords": ["processor", "intel", "ryzen", "pentium", "celeron", "i3", "i5", "i7", "i9"]
+    },
+    {
+      "key": "ram",
+      "label": "Computer / Laptop RAM (DDR3 / DDR4 / DDR5)",
+      "hsn": "84733099",
+      "gst": 18,
+      "keywords": ["ram", "ddr3", "ddr4", "ddr5", "sodimm", "dimm"]
+    },
+    {
+      "key": "ssd_hdd",
+      "label": "SSD / NVMe / Hard Disk (HDD)",
+      "hsn": "84717020",
+      "gst": 18,
+      "keywords": ["ssd", "nvme", "m.2", "sata ssd", "hard disk", "hdd", "external hdd"]
+    },
+    {
+      "key": "smps",
+      "label": "SMPS / Computer Power Supply (PSU)",
+      "hsn": "85044090",
+      "gst": 18,
+      "keywords": ["smps", "psu", "power supply"]
+    },
+    {
+      "key": "ups",
+      "label": "UPS (Uninterruptible Power Supply)",
+      "hsn": "85044090",
+      "gst": 18,
+      "keywords": ["ups", "inverter ups"]
+    },
+    {
+      "key": "gpu",
+      "label": "Graphics Card (GPU)",
+      "hsn": "84733099",
+      "gst": 18,
+      "keywords": ["graphics card", "graphic card", "gpu", "vga card", "rtx", "gtx"]
+    },
+    {
+      "key": "monitor",
+      "label": "Computer Monitor (LED / LCD)",
+      "hsn": "85285200",
+      "gst": 18,
+      "keywords": ["monitor", "led monitor", "lcd monitor"]
+    },
+    {
+      "key": "keyboard",
+      "label": "Keyboard (PC / Laptop / Wireless)",
+      "hsn": "84716040",
+      "gst": 18,
+      "keywords": ["laptop keyboard", "keyboard", "keypad"]
+    },
+    {
+      "key": "mouse",
+      "label": "Mouse (Wired / Wireless / Gaming)",
+      "hsn": "84716060",
+      "gst": 18,
+      "keywords": ["wireless mouse", "gaming mouse", "optical mouse", "mouse"]
+    },
+    {
+      "key": "cabinet",
+      "label": "PC Cabinet / CPU Case",
+      "hsn": "84733099",
+      "gst": 18,
+      "keywords": ["cabinet", "pc case", "cpu case", "chassis"]
+    },
+    {
+      "key": "cooling_fan",
+      "label": "CPU Cooler / Laptop Fan / Cooling Fan",
+      "hsn": "84145990",
+      "gst": 18,
+      "keywords": ["cpu fan", "laptop fan", "cooling fan", "cpu cooler", "exhaust fan", "heatsink"]
+    },
+    {
+      "key": "laptop_parts",
+      "label": "Laptop Hinges / Body / DC Jack / LVDS Cable",
+      "hsn": "84733099",
+      "gst": 18,
+      "keywords": ["hinge", "hinges", "dc jack", "lvds", "edp cable", "laptop body", "palmrest", "touchpad", "cmos"]
+    },
+    {
+      "key": "laptop",
+      "label": "Laptop / Notebook",
+      "hsn": "84713010",
+      "gst": 18,
+      "keywords": ["laptop", "notebook"]
+    },
+    {
+      "key": "desktop_pc",
+      "label": "Desktop Computer / All-in-One PC",
+      "hsn": "84714190",
+      "gst": 18,
+      "keywords": ["desktop", "all in one", "aio pc"]
+    },
+    {
+      "key": "networking",
+      "label": "Wi-Fi Router / Switch / LAN Card / Wi-Fi Dongle",
+      "hsn": "85176290",
+      "gst": 18,
+      "keywords": ["router", "
